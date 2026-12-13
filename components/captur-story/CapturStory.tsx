@@ -2065,8 +2065,8 @@ export function CapturStory() {
 					{/* Process Headline Block (z 4) */}
 					<div className="proc-block" ref={processRef}>
 						<h2 className="proc-title">
-							<span className="p-word m">From</span>
-							<span className="p-word">screen</span>
+							<span className="p-word m">The</span>
+							<span className="p-word">simplest</span>
 							<span
 								className="p-word p-chip"
 								style={{
@@ -2076,33 +2076,55 @@ export function CapturStory() {
 								}}
 								aria-hidden="true"
 							/>
-							<span className="p-word m">to</span>
-							<span className="p-word">trimmed</span>
+							<span className="p-word">video</span>
+							<span className="p-word">recorder,</span>
 							<br />
-							<span className="p-word">built</span>
-							<span className="p-word m">for</span>
-							<span className="p-word">clean</span>
-							<span className="p-word">playback</span>
+							<span className="p-word m">powered</span>
+							<span className="p-word m">by</span>
+							<span className="p-word">blockchain</span>
+							<span className="p-word">proof</span>
 						</h2>
 						<p className="p-sub">
-							Turning raw recordings into trimmed local videos.
+							Record instantly. Capture your face. Edit with built-in auto-zoom
+							and effects. Verify your recordings with blockchain-powered proof.
+							No complicated setup. Just hit record.
 						</p>
-						<a
-							href="/api/download-dmg"
-							download="Captur_0.7.0_aarch64.dmg"
-							className="p-cta"
+						<div
+							style={{
+								display: "flex",
+								gap: "12px",
+								justifyContent: "center",
+								flexWrap: "wrap",
+							}}
 						>
-							<span>Download for Mac</span>
-							<svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
-								<path
-									d="M3 8h10M9 4l4 4-4 4"
-									stroke="currentColor"
-									strokeWidth="1.6"
-									strokeLinecap="round"
-									strokeLinejoin="round"
-								/>
-							</svg>
-						</a>
+							<a
+								href="/api/download-dmg"
+								download="Captur_0.7.0_aarch64.dmg"
+								className="p-cta"
+							>
+								<span>Download Captur</span>
+								<svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+									<path
+										d="M3 8h10M9 4l4 4-4 4"
+										stroke="currentColor"
+										strokeWidth="1.6"
+										strokeLinecap="round"
+										strokeLinejoin="round"
+									/>
+								</svg>
+							</a>
+							<a
+								href="#manifesto"
+								className="p-cta"
+								style={{
+									background: "transparent",
+									color: "#1F2430",
+									border: "1px solid rgba(31, 36, 48, 0.2)",
+								}}
+							>
+								<span>Explore Features</span>
+							</a>
+						</div>
 					</div>
 
 					{/* 12 Cards Layer (z 2) */}
